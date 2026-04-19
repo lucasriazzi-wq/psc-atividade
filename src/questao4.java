@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class exercicio04 {
+public class questao4 {
 
     public static void main(String[] args) {
 
